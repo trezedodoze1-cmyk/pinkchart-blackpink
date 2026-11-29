@@ -645,7 +645,19 @@
     ]
   ],
   "chartsDate": "2026-11-28",
-  "charts": [],
+  "charts": [
+    {
+      "artistKey": "blackpink",
+      "country": "Coreia do Sul",
+      "code": "KR",
+      "period": "weekly",
+      "title": "As If It's Your Last",
+      "position": 192,
+      "streams": 91385,
+      "date": "2026-11-26",
+      "source": "Kworb"
+    }
+  ],
   "sourceLinks": {
     "kworbSongs": "https://kworb.net/spotify/artist/41MozSoPIsD1dJM0CLPjZF_songs.html",
     "kworbAlbums": "https://kworb.net/spotify/artist/41MozSoPIsD1dJM0CLPjZF_albums.html",

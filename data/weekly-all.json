@@ -1,97 +1,97 @@
 {
-  "generated": "2026-11-22",
+  "generated": "2026-11-29",
   "artists": {
     "blackpink": {
       "change": {
-        "streams": 28268616,
-        "dailyStreams": -13955,
-        "monthlyListeners": 22017,
-        "followers": 56346
+        "streams": 27596091,
+        "dailyStreams": -108121,
+        "monthlyListeners": -145436,
+        "followers": 61794
       },
       "current": {
-        "streams": 18066180122,
-        "dailyStreams": 3992796,
-        "monthlyListeners": 17880042,
-        "followers": 61610524,
+        "streams": 18093776213,
+        "dailyStreams": 3884675,
+        "monthlyListeners": 17734606,
+        "followers": 61672318,
         "tracks": 109
       },
-      "charts": []
+      "charts": [
+        {
+          "artistKey": "blackpink",
+          "country": "Coreia do Sul",
+          "code": "KR",
+          "period": "weekly",
+          "title": "As If It's Your Last",
+          "position": 192,
+          "streams": 91385,
+          "date": "2026-11-26",
+          "source": "Kworb"
+        }
+      ]
     },
     "jennie": {
       "change": {
-        "streams": 51171139,
-        "dailyStreams": 265996,
-        "monthlyListeners": 215053,
-        "followers": 62547
+        "streams": 49826473,
+        "dailyStreams": 62967,
+        "monthlyListeners": 403698,
+        "followers": 67685
       },
       "current": {
-        "streams": 9037029167,
-        "dailyStreams": 6879906,
+        "streams": 9086855640,
+        "dailyStreams": 6942873,
         "tracks": 45,
-        "monthlyListeners": 49497213,
-        "followers": 17155515
+        "monthlyListeners": 49900911,
+        "followers": 17223200
       },
       "charts": []
     },
     "lisa": {
       "change": {
-        "streams": 30616602,
-        "dailyStreams": -275362,
-        "monthlyListeners": -188262,
-        "followers": 57174
+        "streams": 29104682,
+        "dailyStreams": -77467,
+        "monthlyListeners": -1009632,
+        "followers": 58505
       },
       "current": {
-        "streams": 5834061327,
-        "dailyStreams": 4115669,
+        "streams": 5863166009,
+        "dailyStreams": 4038202,
         "tracks": 38,
-        "monthlyListeners": 19496932,
-        "followers": 17051363
+        "monthlyListeners": 18487300,
+        "followers": 17109868
       },
       "charts": []
     },
     "rose": {
       "change": {
-        "streams": 20038905,
-        "dailyStreams": 3106,
-        "monthlyListeners": -671663,
-        "followers": 33978
+        "streams": 19792710,
+        "dailyStreams": -40232,
+        "monthlyListeners": -800682,
+        "followers": 36736
       },
       "current": {
-        "streams": 6015806887,
-        "dailyStreams": 2921579,
+        "streams": 6035599597,
+        "dailyStreams": 2881347,
         "tracks": 19,
-        "monthlyListeners": 24390906,
-        "followers": 16570201
+        "monthlyListeners": 23590224,
+        "followers": 16606937
       },
       "charts": []
     },
     "jisoo": {
       "change": {
-        "streams": 11245725,
-        "dailyStreams": -166444,
-        "monthlyListeners": 326583,
-        "followers": 44544
+        "streams": 12633944,
+        "dailyStreams": 109013,
+        "monthlyListeners": -27832,
+        "followers": 44607
       },
       "current": {
-        "streams": 1482360822,
-        "dailyStreams": 1309785,
+        "streams": 1489237342,
+        "dailyStreams": 1481083,
         "tracks": 15,
-        "monthlyListeners": 7515792,
-        "followers": 10173582
+        "monthlyListeners": 7487960,
+        "followers": 10218189
       },
-      "charts": [
-        {
-          "artistKey": "jisoo",
-          "country": "Coreia do Sul",
-          "code": "KR",
-          "period": "weekly",
-          "title": "ADDICTED",
-          "position": 167,
-          "streams": 99208,
-          "date": "2026-11-19",
-          "source": "Kworb"
-        }
-      ]
+      "charts": []
     }
   },
   "description": "Somente comparações entre coletas reais."
