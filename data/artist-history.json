@@ -409,6 +409,12 @@
       "monthlyListeners": 17661883,
       "followers": 61691941,
       "followersApproximate": false
+    },
+    {
+      "date": "2026-12-01",
+      "monthlyListeners": 17631142,
+      "followers": 61699188,
+      "followersApproximate": false
     }
   ],
   "jennie": [
@@ -822,6 +828,12 @@
       "monthlyListeners": 48985820,
       "followers": 17243632,
       "followersApproximate": false
+    },
+    {
+      "date": "2026-12-01",
+      "monthlyListeners": 49001652,
+      "followers": 17251691,
+      "followersApproximate": false
     }
   ],
   "lisa": [
@@ -1231,6 +1243,12 @@
       "dailyStreams": 3601336,
       "monthlyListeners": 18209638,
       "followers": 17127969,
+      "followersApproximate": false
+    },
+    {
+      "date": "2026-12-01",
+      "monthlyListeners": 18062466,
+      "followers": 17135264,
       "followersApproximate": false
     }
   ],
@@ -1642,6 +1660,12 @@
       "monthlyListeners": 23272166,
       "followers": 16618422,
       "followersApproximate": false
+    },
+    {
+      "date": "2026-12-01",
+      "monthlyListeners": 23139395,
+      "followers": 16622692,
+      "followersApproximate": false
     }
   ],
   "jisoo": [
@@ -1969,6 +1993,12 @@
       "date": "2026-11-30",
       "monthlyListeners": 7351326,
       "followers": 10231830,
+      "followersApproximate": false
+    },
+    {
+      "date": "2026-12-01",
+      "monthlyListeners": 7205834,
+      "followers": 10236831,
       "followersApproximate": false
     }
   ]

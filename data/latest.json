@@ -15,14 +15,14 @@
       "approximate": false
     },
     "monthlyListeners": {
-      "value": 17661883,
-      "date": "2026-11-30",
+      "value": 17631142,
+      "date": "2026-12-01",
       "source": "Metrika (Spotify)",
       "approximate": false
     },
     "followers": {
-      "value": 61691941,
-      "date": "2026-11-30",
+      "value": 61699188,
+      "date": "2026-12-01",
       "source": "Metrika (Spotify)",
       "approximate": false
     },
@@ -644,7 +644,7 @@
       5019
     ]
   ],
-  "chartsDate": "2026-11-29",
+  "chartsDate": "2026-11-30",
   "charts": [
     {
       "artistKey": "blackpink",
