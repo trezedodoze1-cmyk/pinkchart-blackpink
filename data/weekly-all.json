@@ -1,95 +1,83 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-06",
   "artists": {
     "blackpink": {
       "change": {
-        "streams": 27596091,
-        "dailyStreams": -108121,
-        "monthlyListeners": -145436,
-        "followers": 61794
+        "streams": 27075184,
+        "dailyStreams": 155348,
+        "monthlyListeners": -61277,
+        "followers": 74436
       },
       "current": {
-        "streams": 18093776213,
-        "dailyStreams": 3884675,
-        "monthlyListeners": 17734606,
-        "followers": 61672318,
+        "streams": 18120851397,
+        "dailyStreams": 4040023,
+        "monthlyListeners": 17673329,
+        "followers": 61746754,
         "tracks": 109
       },
-      "charts": [
-        {
-          "artistKey": "blackpink",
-          "country": "Coreia do Sul",
-          "code": "KR",
-          "period": "weekly",
-          "title": "As If It's Your Last",
-          "position": 192,
-          "streams": 91385,
-          "date": "2026-11-26",
-          "source": "Kworb"
-        }
-      ]
+      "charts": []
     },
     "jennie": {
       "change": {
-        "streams": 49826473,
-        "dailyStreams": 62967,
-        "monthlyListeners": 403698,
-        "followers": 67685
+        "streams": 48779403,
+        "dailyStreams": 437029,
+        "monthlyListeners": -816813,
+        "followers": 110846
       },
       "current": {
-        "streams": 9086855640,
-        "dailyStreams": 6942873,
+        "streams": 9135635043,
+        "dailyStreams": 7379902,
         "tracks": 45,
-        "monthlyListeners": 49900911,
-        "followers": 17223200
+        "monthlyListeners": 49084098,
+        "followers": 17334046
       },
       "charts": []
     },
     "lisa": {
       "change": {
-        "streams": 29104682,
-        "dailyStreams": -77467,
-        "monthlyListeners": -1009632,
-        "followers": 58505
+        "streams": 28800896,
+        "dailyStreams": 5967,
+        "monthlyListeners": -626112,
+        "followers": 87990
       },
       "current": {
-        "streams": 5863166009,
-        "dailyStreams": 4038202,
-        "tracks": 38,
-        "monthlyListeners": 18487300,
-        "followers": 17109868
+        "streams": 5891966905,
+        "dailyStreams": 4044169,
+        "tracks": 39,
+        "monthlyListeners": 17861188,
+        "followers": 17197858
       },
       "charts": []
     },
     "rose": {
       "change": {
-        "streams": 19792710,
-        "dailyStreams": -40232,
-        "monthlyListeners": -800682,
-        "followers": 36736
+        "streams": 19572162,
+        "dailyStreams": 132382,
+        "monthlyListeners": -482994,
+        "followers": 46923
       },
       "current": {
-        "streams": 6035599597,
-        "dailyStreams": 2881347,
+        "streams": 6055171759,
+        "dailyStreams": 3013729,
         "tracks": 19,
-        "monthlyListeners": 23590224,
-        "followers": 16606937
+        "monthlyListeners": 23107230,
+        "followers": 16653860
       },
       "charts": []
     },
     "jisoo": {
       "change": {
-        "streams": 12633944,
-        "dailyStreams": 109013,
-        "monthlyListeners": -27832,
-        "followers": 44607
+        "streams": 11443402,
+        "dailyStreams": -168069,
+        "monthlyListeners": -676296,
+        "followers": 54731
       },
       "current": {
-        "streams": 1489237342,
-        "dailyStreams": 1481083,
+        "streams": 1493804224,
+        "dailyStreams": 1141716,
         "tracks": 15,
-        "monthlyListeners": 7487960,
-        "followers": 10218189
+        "monthlyListeners": 6811664,
+        "followers": 10272920
       },
       "charts": []
     }

@@ -1,29 +1,17 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-06",
   "current": {
-    "streams": 18093776213,
-    "dailyStreams": 3884675,
-    "monthlyListeners": 17734606,
-    "followers": 61672318,
+    "streams": 18120851397,
+    "dailyStreams": 4040023,
+    "monthlyListeners": 17673329,
+    "followers": 61746754,
     "tracks": 109
   },
   "change": {
-    "streams": 27596091,
-    "dailyStreams": -108121,
-    "monthlyListeners": -145436,
-    "followers": 61794
+    "streams": 27075184,
+    "dailyStreams": 155348,
+    "monthlyListeners": -61277,
+    "followers": 74436
   },
-  "charts": [
-    {
-      "artistKey": "blackpink",
-      "country": "Coreia do Sul",
-      "code": "KR",
-      "period": "weekly",
-      "title": "As If It's Your Last",
-      "position": 192,
-      "streams": 91385,
-      "date": "2026-11-26",
-      "source": "Kworb"
-    }
-  ]
+  "charts": []
 }
