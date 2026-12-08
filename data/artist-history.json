@@ -447,6 +447,17 @@
       "monthlyListeners": 17673329,
       "followers": 61746754,
       "followersApproximate": false
+    },
+    {
+      "date": "2026-12-06",
+      "streams": 18124826952,
+      "dailyStreams": 3975555
+    },
+    {
+      "date": "2026-12-07",
+      "monthlyListeners": 17758187,
+      "followers": 61779452,
+      "followersApproximate": false
     }
   ],
   "jennie": [
@@ -898,6 +909,17 @@
       "monthlyListeners": 49084098,
       "followers": 17334046,
       "followersApproximate": false
+    },
+    {
+      "date": "2026-12-06",
+      "streams": 9142533614,
+      "dailyStreams": 6965794
+    },
+    {
+      "date": "2026-12-07",
+      "monthlyListeners": 48945740,
+      "followers": 17367903,
+      "followersApproximate": false
     }
   ],
   "lisa": [
@@ -1345,6 +1367,17 @@
       "dailyStreams": 4044169,
       "monthlyListeners": 17861188,
       "followers": 17197858,
+      "followersApproximate": false
+    },
+    {
+      "date": "2026-12-06",
+      "streams": 5895884160,
+      "dailyStreams": 3691167
+    },
+    {
+      "date": "2026-12-07",
+      "monthlyListeners": 17878705,
+      "followers": 17227544,
       "followersApproximate": false
     }
   ],
@@ -1794,6 +1827,17 @@
       "monthlyListeners": 23107230,
       "followers": 16653860,
       "followersApproximate": false
+    },
+    {
+      "date": "2026-12-06",
+      "streams": 6058086197,
+      "dailyStreams": 2962464
+    },
+    {
+      "date": "2026-12-07",
+      "monthlyListeners": 23123140,
+      "followers": 16671698,
+      "followersApproximate": false
     }
   ],
   "jisoo": [
@@ -2151,6 +2195,17 @@
       "date": "2026-12-05",
       "monthlyListeners": 6811664,
       "followers": 10272920,
+      "followersApproximate": false
+    },
+    {
+      "date": "2026-12-06",
+      "streams": 1501396759,
+      "dailyStreams": 1084641
+    },
+    {
+      "date": "2026-12-07",
+      "monthlyListeners": 6705343,
+      "followers": 10293252,
       "followersApproximate": false
     }
   ]
