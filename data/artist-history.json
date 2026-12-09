@@ -457,7 +457,9 @@
       "date": "2026-12-07",
       "monthlyListeners": 17758187,
       "followers": 61779452,
-      "followersApproximate": false
+      "followersApproximate": false,
+      "streams": 18128620926,
+      "dailyStreams": 3793974
     }
   ],
   "jennie": [
@@ -919,6 +921,14 @@
       "date": "2026-12-07",
       "monthlyListeners": 48945740,
       "followers": 17367903,
+      "followersApproximate": false,
+      "streams": 9148878363,
+      "dailyStreams": 6411972
+    },
+    {
+      "date": "2026-12-08",
+      "monthlyListeners": 48911719,
+      "followers": 17379786,
       "followersApproximate": false
     }
   ],
@@ -1378,7 +1388,9 @@
       "date": "2026-12-07",
       "monthlyListeners": 17878705,
       "followers": 17227544,
-      "followersApproximate": false
+      "followersApproximate": false,
+      "streams": 5899586912,
+      "dailyStreams": 3502762
     }
   ],
   "rose": [
@@ -1837,6 +1849,14 @@
       "date": "2026-12-07",
       "monthlyListeners": 23123140,
       "followers": 16671698,
+      "followersApproximate": false,
+      "streams": 6060827147,
+      "dailyStreams": 2788976
+    },
+    {
+      "date": "2026-12-08",
+      "monthlyListeners": 23168097,
+      "followers": 16678235,
       "followersApproximate": false
     }
   ],
@@ -2206,6 +2226,12 @@
       "date": "2026-12-07",
       "monthlyListeners": 6705343,
       "followers": 10293252,
+      "followersApproximate": false
+    },
+    {
+      "date": "2026-12-08",
+      "monthlyListeners": 6662093,
+      "followers": 10300540,
       "followersApproximate": false
     }
   ]
