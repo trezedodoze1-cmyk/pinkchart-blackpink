@@ -834,5 +834,16 @@
     "streams": 91385,
     "date": "2026-11-26",
     "source": "Kworb"
+  },
+  {
+    "artistKey": "blackpink",
+    "country": "Coreia do Sul",
+    "code": "KR",
+    "period": "daily",
+    "title": "As If It's Your Last",
+    "position": 198,
+    "streams": 12909,
+    "date": "2026-12-08",
+    "source": "Kworb"
   }
 ]

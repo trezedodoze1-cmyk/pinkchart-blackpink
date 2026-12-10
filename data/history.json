@@ -459,5 +459,13 @@
     "followersApproximate": false,
     "streams": 18128620926,
     "dailyStreams": 3793974
+  },
+  {
+    "date": "2026-12-09",
+    "streams": 18136781205,
+    "dailyStreams": 4171664,
+    "monthlyListeners": 17877620,
+    "followers": 61803420,
+    "followersApproximate": false
   }
 ]
