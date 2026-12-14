@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-14",
   "current": {
-    "streams": 18120851397,
-    "dailyStreams": 4040023,
-    "monthlyListeners": 17673329,
-    "followers": 61746754,
+    "streams": 18153693197,
+    "dailyStreams": 4177140,
+    "monthlyListeners": 17950164,
+    "followers": 61852358,
     "tracks": 109
   },
   "change": {
-    "streams": 27075184,
-    "dailyStreams": 155348,
-    "monthlyListeners": -61277,
-    "followers": 74436
+    "streams": 28866245,
+    "dailyStreams": 201585,
+    "monthlyListeners": 276835,
+    "followers": 105604
   },
   "charts": []
 }
