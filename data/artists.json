@@ -645,8 +645,20 @@
         5370
       ]
     ],
-    "chartsDate": "2026-12-14",
-    "charts": [],
+    "chartsDate": "2026-12-15",
+    "charts": [
+      {
+        "artistKey": "blackpink",
+        "country": "Coreia do Sul",
+        "code": "KR",
+        "period": "daily",
+        "title": "As If It's Your Last",
+        "position": 193,
+        "streams": 12780,
+        "date": "2026-12-15",
+        "source": "Kworb"
+      }
+    ],
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/41MozSoPIsD1dJM0CLPjZF_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/41MozSoPIsD1dJM0CLPjZF_albums.html",
@@ -943,7 +955,7 @@
       ]
     ],
     "charts": [],
-    "chartsDate": "2026-12-14",
+    "chartsDate": "2026-12-15",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/250b0Wlc5Vk0CoUsaCY84M_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/250b0Wlc5Vk0CoUsaCY84M_albums.html",
@@ -1210,7 +1222,7 @@
       ]
     ],
     "charts": [],
-    "chartsDate": "2026-12-14",
+    "chartsDate": "2026-12-15",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/5L1lO4eRHmJ7a0Q6csE5cT_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/5L1lO4eRHmJ7a0Q6csE5cT_albums.html",
@@ -1225,20 +1237,20 @@
     "artistId": "3eVa5w3URK5duf6eyVDbu9",
     "metrics": {
       "streams": {
-        "value": 6080812369,
-        "date": "2026-12-14",
+        "value": 6083499736,
+        "date": "2026-12-15",
         "source": "Kworb",
         "approximate": false
       },
       "dailyStreams": {
-        "value": 2610134,
-        "date": "2026-12-14",
+        "value": 2735734,
+        "date": "2026-12-15",
         "source": "Kworb",
         "approximate": false
       },
       "tracks": {
         "value": 19,
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "source": "Kworb",
         "approximate": false
       },
@@ -1255,52 +1267,52 @@
         "approximate": false
       }
     },
-    "songsDate": "2026-12-14",
+    "songsDate": "2026-12-15",
     "songs": [
       [
         "APT.",
-        2742503548,
-        1035197
+        2743540984,
+        1037436
       ],
       [
         "On The Ground",
-        603498378,
-        87893
+        603587729,
+        89351
       ],
       [
         "toxic till the end",
-        508487391,
-        297818
+        508806155,
+        318764
       ],
       [
         "Gone",
-        484857284,
-        97125
+        484958810,
+        101526
       ],
       [
         "number one girl",
-        387174420,
-        238963
+        387431273,
+        256853
       ],
       [
         "Messy (From F1Â® The Movie)",
-        213708711,
-        140996
+        213872223,
+        163512
       ],
       [
         "On My Mind",
-        158606595,
-        71076
+        158686011,
+        79416
       ],
       [
         "drinks or coffee",
-        151398945,
-        69098
+        151471229,
+        72284
       ],
       [
         "stay a little longer",
-        123476783,
-        94680
+        123575873,
+        99090
       ],
       [
         "Without You (Feat. ROSE)",
@@ -1309,70 +1321,70 @@
       ],
       [
         "3am",
-        106904518,
-        70808
+        106981171,
+        76653
       ],
       [
         "two years",
-        103686340,
-        67123
+        103759575,
+        73235
       ],
       [
         "gameboy",
-        98849362,
-        41893
+        98897617,
+        48255
       ],
       [
         "too bad for us",
-        63598151,
-        31564
+        63633849,
+        35698
       ],
       [
         "dance all night",
-        63008200,
-        32765
+        63044091,
+        35891
       ],
       [
         "call it the end",
-        51971622,
-        26776
+        52001065,
+        29443
       ],
       [
         "not the same",
-        50168125,
-        25307
+        50196407,
+        28282
       ],
       [
         "Gone - Live",
-        31339412,
-        5812
+        31345406,
+        5994
       ],
       [
         "new trick",
-        28904334,
-        126873
+        29040018,
+        135684
       ]
     ],
-    "albumsDate": "2026-12-14",
+    "albumsDate": "2026-12-15",
     "albums": [
       [
         "rosie",
-        4451227405,
-        2031992
+        4453339289,
+        2111884
       ],
       [
         "^ Canciones para bailar en la cocina",
-        2742503548,
-        1035197
+        2743540984,
+        1037436
       ],
       [
         "You'll Be Alright, Kid",
-        158606595,
-        71076
+        158686011,
+        79416
       ]
     ],
     "charts": [],
-    "chartsDate": "2026-12-14",
+    "chartsDate": "2026-12-15",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/3eVa5w3URK5duf6eyVDbu9_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/3eVa5w3URK5duf6eyVDbu9_albums.html",
@@ -1515,7 +1527,7 @@
         "source": "Spotify Top"
       }
     ],
-    "chartsDate": "2026-12-14",
+    "chartsDate": "2026-12-15",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/6UZ0ba50XreR4TM8u322gs_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/6UZ0ba50XreR4TM8u322gs_albums.html",
