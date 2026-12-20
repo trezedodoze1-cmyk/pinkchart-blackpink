@@ -1,83 +1,83 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-20",
   "artists": {
     "blackpink": {
       "change": {
-        "streams": 28866245,
-        "dailyStreams": 201585,
-        "monthlyListeners": 276835,
-        "followers": 105604
+        "streams": 28760497,
+        "dailyStreams": -140429,
+        "monthlyListeners": -19858,
+        "followers": 79564
       },
       "current": {
-        "streams": 18153693197,
-        "dailyStreams": 4177140,
-        "monthlyListeners": 17950164,
-        "followers": 61852358,
+        "streams": 18178275941,
+        "dailyStreams": 4132970,
+        "monthlyListeners": 17924941,
+        "followers": 61918984,
         "tracks": 109
       },
       "charts": []
     },
     "jennie": {
       "change": {
-        "streams": 48271709,
-        "dailyStreams": -73060,
-        "monthlyListeners": -16572,
-        "followers": 105991
+        "streams": 47846567,
+        "dailyStreams": -125498,
+        "monthlyListeners": 175016,
+        "followers": 76892
       },
       "current": {
-        "streams": 9190805323,
-        "dailyStreams": 6892734,
+        "streams": 9231821582,
+        "dailyStreams": 7036141,
         "tracks": 45,
-        "monthlyListeners": 49067526,
-        "followers": 17440037
+        "monthlyListeners": 49192586,
+        "followers": 17504404
       },
       "charts": []
     },
     "lisa": {
       "change": {
-        "streams": 27186462,
-        "dailyStreams": 94342,
-        "monthlyListeners": 120127,
-        "followers": 94090
+        "streams": 26711093,
+        "dailyStreams": -197646,
+        "monthlyListeners": -8335,
+        "followers": 66142
       },
       "current": {
-        "streams": 5923070622,
-        "dailyStreams": 3785509,
+        "streams": 5946043804,
+        "dailyStreams": 3870522,
         "tracks": 39,
-        "monthlyListeners": 17981315,
-        "followers": 17291948
+        "monthlyListeners": 17974166,
+        "followers": 17347124
       },
       "charts": []
     },
     "rose": {
       "change": {
-        "streams": 20164405,
-        "dailyStreams": -124905,
-        "monthlyListeners": 116806,
-        "followers": 56754
+        "streams": 18757346,
+        "dailyStreams": -201559,
+        "monthlyListeners": -206515,
+        "followers": 41570
       },
       "current": {
-        "streams": 6078250602,
-        "dailyStreams": 2837559,
+        "streams": 6094218756,
+        "dailyStreams": 2697722,
         "tracks": 19,
-        "monthlyListeners": 23224036,
-        "followers": 16710614
+        "monthlyListeners": 23035134,
+        "followers": 16745239
       },
       "charts": []
     },
     "jisoo": {
       "change": {
-        "streams": 7592535,
-        "dailyStreams": -57075,
-        "monthlyListeners": -377908,
-        "followers": 65657
+        "streams": 6992151,
+        "dailyStreams": -85770,
+        "monthlyListeners": -222563,
+        "followers": 50239
       },
       "current": {
-        "streams": 1501396759,
-        "dailyStreams": 1084641,
+        "streams": 1508388910,
+        "dailyStreams": 998871,
         "tracks": 15,
-        "monthlyListeners": 6433756,
-        "followers": 10338577
+        "monthlyListeners": 6248868,
+        "followers": 10380283
       },
       "charts": []
     }
