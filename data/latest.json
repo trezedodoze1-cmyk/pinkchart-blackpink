@@ -3,648 +3,648 @@
   "artistId": "41MozSoPIsD1dJM0CLPjZF",
   "metrics": {
     "streams": {
-      "value": 18182326169,
-      "date": "2026-12-20",
+      "value": 18186091949,
+      "date": "2026-12-21",
       "source": "Kworb",
       "approximate": false
     },
     "dailyStreams": {
-      "value": 4050228,
-      "date": "2026-12-20",
+      "value": 3765780,
+      "date": "2026-12-21",
       "source": "Kworb",
       "approximate": false
     },
     "monthlyListeners": {
-      "value": 17891438,
-      "date": "2026-12-20",
+      "value": 17870712,
+      "date": "2026-12-21",
       "source": "Metrika (Spotify)",
       "approximate": false
     },
     "followers": {
-      "value": 61931770,
-      "date": "2026-12-20",
+      "value": 61944538,
+      "date": "2026-12-21",
       "source": "Metrika (Spotify)",
       "approximate": false
     },
     "tracks": {
       "value": 109,
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "source": "Kworb",
       "approximate": false
     }
   },
-  "songsDate": "2026-12-20",
+  "songsDate": "2026-12-21",
   "songs": [
     [
       "How You Like That",
-      1313266375,
-      215821
+      1313463224,
+      196849
     ],
     [
       "Kill This Love",
-      1093117272,
-      161518
+      1093267519,
+      150247
     ],
     [
       "Pink Venom",
-      1056352680,
-      201483
+      1056538401,
+      185721
     ],
     [
       "Shut Down",
-      929991576,
-      190619
+      930167299,
+      175723
     ],
     [
       "DDU-DU DDU-DU",
-      907875122,
-      181321
+      908039445,
+      164323
     ],
     [
       "As If It's Your Last",
-      839671965,
-      271928
+      839931343,
+      259378
     ],
     [
       "Kiss And Make Up",
-      794933894,
-      131885
+      795054781,
+      120887
     ],
     [
       "Lovesick Girls",
-      780399763,
-      179608
+      780567601,
+      167838
     ],
     [
       "BOOMBAYAH",
-      746038665,
-      198342
+      746224934,
+      186269
     ],
     [
       "JUMP",
-      741039284,
-      466787
+      741460277,
+      420993
     ],
     [
       "Ice Cream (with Selena Gomez)",
-      682953497,
-      77716
+      683023838,
+      70341
     ],
     [
       "Pretty Savage",
-      608848265,
-      128587
+      608967978,
+      119713
     ],
     [
       "PLAYING WITH FIRE",
-      583097933,
-      181298
+      583270824,
+      172891
     ],
     [
       "WHISTLE",
-      519178732,
-      125107
+      519297212,
+      118480
     ],
     [
       "Typa Girl",
-      494697805,
-      88467
+      494780181,
+      82376
     ],
     [
       "Forever Young",
-      461871451,
-      125645
+      461993426,
+      121975
     ],
     [
       "Sour Candy (with BLACKPINK)",
-      431674354,
-      43556
+      431714294,
+      39940
     ],
     [
       "Don't Know What To Do",
-      375842805,
-      71361
+      375912613,
+      69808
     ],
     [
       "Tally",
-      350781232,
-      47537
+      350825338,
+      44106
     ],
     [
       "Love To Hate Me",
-      299733128,
-      54139
+      299786189,
+      53061
     ],
     [
       "STAY",
-      294835850,
-      61187
+      294893269,
+      57419
     ],
     [
       "Crazy Over You",
-      287456943,
-      46728
+      287502672,
+      45729
     ],
     [
       "Hard to Love",
-      278826832,
-      43866
+      278866321,
+      39489
     ],
     [
       "Bet You Wanna (feat. Cardi B)",
-      226015670,
-      23297
+      226037402,
+      21732
     ],
     [
       "You Never Know",
-      210852707,
-      32828
+      210883416,
+      30709
     ],
     [
       "Really",
-      202752328,
-      35957
+      202786240,
+      33912
     ],
     [
       "Kick It",
-      196303423,
-      35626
+      196338407,
+      34984
     ],
     [
       "See U Later",
-      177955705,
-      36027
+      177988519,
+      32814
     ],
     [
       "THE GIRLS - BLACKPINK THE GAME OST",
-      171416118,
-      38978
+      171451138,
+      35020
     ],
     [
       "The Happiest Girl",
-      169838904,
-      29564
+      169866435,
+      27531
     ],
     [
       "Ready For Love",
-      155519574,
-      33414
+      155549353,
+      29779
     ],
     [
       "Yeah Yeah Yeah",
-      151266960,
-      22317
+      151287743,
+      20783
     ],
     [
       "Hope Not",
-      144612077,
-      20777
+      144631409,
+      19332
     ],
     [
       "GO",
-      117114865,
-      137451
+      117239454,
+      124589
     ],
     [
       "BOOMBAYAH - Japanese Version",
-      101107425,
-      9795
+      101116792,
+      9367
     ],
     [
       "DDU-DU DDU-DU - Remix",
-      96281813,
-      13085
+      96293695,
+      11882
     ],
     [
       "DDU-DU DDU-DU - Japanese Version",
-      82509808,
-      9461
+      82518574,
+      8766
     ],
     [
       "WHISTLE - Acoustic Ver.",
-      82245078,
-      10626
+      82255150,
+      10072
     ],
     [
       "SO HOT - THEBLACKLABEL REMIX BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      80900910,
-      11700
+      80912497,
+      11587
     ],
     [
       "Champion",
-      58356930,
-      65892
+      58418069,
+      61139
     ],
     [
       "AS IF ITâS YOUR LAST - Japanese Version",
-      57837660,
-      13464
+      57850661,
+      13001
     ],
     [
       "FOREVER YOUNG - Japanese Version",
-      47312205,
-      5231
+      47317328,
+      5123
     ],
     [
       "WHISTLE - Japanese Version",
-      46679622,
-      3380
+      46682754,
+      3132
     ],
     [
       "PLAYING WITH FIRE - Japanese Version",
-      44622465,
-      3735
+      44626121,
+      3656
     ],
     [
       "DDU-DU DDU-DU - Live",
-      43409362,
-      4780
+      43413782,
+      4420
     ],
     [
       "Me and my",
-      41363374,
-      49818
+      41408383,
+      45009
     ],
     [
       "SEE U LATER - Japanese Version",
-      40407833,
-      4367
+      40411998,
+      4165
     ],
     [
       "REALLY - Japanese Version",
-      38961736,
-      4436
+      38965991,
+      4255
     ],
     [
       "STAY - Japanese Version",
-      38461100,
-      2884
+      38464030,
+      2930
     ],
     [
       "KILL THIS LOVE - JP Ver.",
-      38060140,
-      2030
+      38062055,
+      1915
     ],
     [
       "Kiss and Make Up - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      34346869,
-      12060
+      34358112,
+      11243
     ],
     [
       "Fxxxboy",
-      29221574,
-      28445
+      29248079,
+      26505
     ],
     [
       "LET IT BEã YOU&Iã ONLY LOOK AT ME / ROSÃ - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME",
-      25324967,
-      3299
+      25328115,
+      3148
     ],
     [
       "Pretty Savage - JP Ver.",
-      20529241,
-      1460
+      20530520,
+      1279
     ],
     [
       "éªã®è¯ / JISOO - LIVE BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      15347533,
-      2583
+      15350567,
+      3034
     ],
     [
       "DDU-DU DDU-DU - Remix -JP Ver.-",
-      14292944,
-      1039
+      14293868,
+      924
     ],
     [
       "Pretty Savage - Live",
-      13036824,
-      2459
+      13039168,
+      2344
     ],
     [
       "YOU & I + ONLY LOOK AT ME - Live",
-      11607687,
-      2397
+      11610246,
+      2559
     ],
     [
       "How You Like That - JP Ver.",
-      11540444,
-      4588
+      11544903,
+      4459
     ],
     [
       "Crazy Over You - Live",
-      11306782,
-      1571
+      11308197,
+      1415
     ],
     [
       "DDU-DU DDU-DU - Live",
-      11121055,
-      1923
+      11122936,
+      1881
     ],
     [
       "Sour Candy (with BLACKPINK) - Shygirl & Mura Masa Remix",
-      9675591,
-      889
+      9676373,
+      782
     ],
     [
       "Love To Hate Me + You Never Know - Live",
-      9214196,
-      1516
+      9215783,
+      1587
     ],
     [
       "PLAYING WITH FIRE - Live",
-      8968425,
-      2244
+      8970741,
+      2316
     ],
     [
       "Don't Know What To Do - Live",
-      8901584,
-      1271
+      8902846,
+      1262
     ],
     [
       "DDU-DU DDU-DU - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      8720186,
-      471
+      8720632,
+      446
     ],
     [
       "WHISTLE - Acoustic Ver.ãJapanese Version",
-      7928808,
+      7929197,
       389
     ],
     [
       "Forever Young - Live",
-      7817740,
-      974
+      7818619,
+      879
     ],
     [
       "BOOMBAYAH - Live",
-      7115912,
-      1026
+      7116936,
+      1024
     ],
     [
       "WHISTLE - Live",
-      6991021,
-      1002
+      6991958,
+      937
     ],
     [
       "SOLO - Live",
-      6983896,
-      684
+      6984519,
+      623
     ],
     [
       "As If It's Your Last - Live",
-      6699035,
-      1036
+      6700034,
+      999
     ],
     [
       "Kill This Love - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      6670269,
-      767
+      6670976,
+      707
     ],
     [
       "BOOMBAYAH - Live",
-      6560853,
-      870
+      6561595,
+      742
     ],
     [
       "ã©ã¹ãã»ã¯ãªã¹ãã¹ ã èµ¤é¼»ã®ããã«ã¤ - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      5982789,
-      5082
+      5987674,
+      4885
     ],
     [
       "Forever Young - Live",
-      5906953,
-      992
+      5907949,
+      996
     ],
     [
       "DON'T KNOW WHAT TO DO - JP Ver.",
-      5714208,
-      857
+      5714986,
+      778
     ],
     [
       "DDU DDU-DU (Remix Version) - Live",
-      5699153,
-      408
+      5699560,
+      407
     ],
     [
       "FOREVER YOUNG - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      5611574,
-      565
+      5612169,
+      595
     ],
     [
       "PLAYING WITH FIRE - Live",
-      5515212,
-      674
+      5515873,
+      661
     ],
     [
       "STAY (Remix Version) - Live",
-      5396679,
-      441
+      5397019,
+      340
     ],
     [
       "WHISTLE (Remix Version) - Live",
-      5381970,
-      602
+      5382564,
+      594
     ],
     [
       "Really (Reggae Version) - Live",
-      5340359,
-      378
+      5340811,
+      452
     ],
     [
       "As If It's Your Last - Live",
-      5287562,
-      513
+      5288044,
+      482
     ],
     [
       "BOOMBAYAH - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      5091991,
-      597
+      5092595,
+      604
     ],
     [
       "STAY - Live",
-      4682034,
-      740
+      4682689,
+      655
     ],
     [
       "WHISTLE - Live",
-      4635947,
-      333
+      4636285,
+      338
     ],
     [
       "Donât Know What To Do - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      4598462,
-      350
+      4598795,
+      333
     ],
     [
       "WHISTLE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      4588628,
-      449
+      4589092,
+      464
     ],
     [
       "STAY - Remix / JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      4413073,
-      365
-    ],
-    [
-      "You Never Know - JP Ver.",
-      4287446,
-      455
-    ],
-    [
-      "KICK IT - JP Ver.",
-      4267306,
-      784
-    ],
-    [
-      "HOPE NOT - JP Ver.",
-      4238385,
-      514
-    ],
-    [
-      "DDU-DU DDU-DU - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      4111192,
+      4413409,
       336
     ],
     [
+      "You Never Know - JP Ver.",
+      4287949,
+      503
+    ],
+    [
+      "KICK IT - JP Ver.",
+      4268045,
+      739
+    ],
+    [
+      "HOPE NOT - JP Ver.",
+      4238975,
+      590
+    ],
+    [
+      "DDU-DU DDU-DU - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+      4111514,
+      322
+    ],
+    [
       "See U Later - Live",
-      4050376,
-      382
+      4050694,
+      318
     ],
     [
       "AS IF ITâS YOUR LAST - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      4031844,
-      473
+      4032326,
+      482
     ],
     [
       "Kiss and Make Up (Remix) [Mixed]",
-      3885957,
-      212
+      3886127,
+      170
     ],
     [
       "REALLY - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      3689934,
-      305
+      3690209,
+      275
     ],
     [
       "PLAYING WITH FIRE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      3679415,
-      358
+      3679752,
+      337
     ],
     [
       "Kick It - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      3550931,
-      253
+      3551182,
+      251
     ],
     [
       "SEE U LATER - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-      3094254,
-      253
+      3094486,
+      232
     ],
     [
       "BOOMBAYAH - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      3037113,
-      345
+      3037397,
+      284
     ],
     [
       "FOREVER YOUNG - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      3018765,
-      299
+      3019058,
+      293
     ],
     [
       "WHISTLE - Acoustic Ver. BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      2834297,
-      250
+      2834551,
+      254
     ],
     [
       "STAY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      2773166,
-      278
+      2773401,
+      235
     ],
     [
       "AS IF ITâS YOUR LAST - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      2587023,
-      300
+      2587302,
+      279
     ],
     [
       "PLAYING WITH FIRE - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      2422336,
-      240
+      2422553,
+      217
     ],
     [
       "REALLY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      2235345,
-      239
+      2235594,
+      249
     ],
     [
       "SEE U LATER - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      2109839,
-      217
+      2110025,
+      186
     ]
   ],
-  "albumsDate": "2026-12-20",
+  "albumsDate": "2026-12-21",
   "albums": [
     [
       "THE ALBUM",
-      4409526348,
-      758724
+      4410232320,
+      705972
     ],
     [
       "BORN PINK",
-      3587275563,
-      657267
+      3587881071,
+      605508
     ],
     [
       "BLACKPINK 2021 'THE SHOW' LIVE",
-      3276045197,
-      571987
+      3276574892,
+      529695
     ],
     [
       "THE ALBUM (JP Ver.)",
-      2312916132,
-      387991
+      2313281074,
+      364942
     ],
     [
       "DEADLINE",
-      987096027,
-      748393
+      987774262,
+      678235
     ],
     [
       "Dua Lipa (Complete Edition)",
-      794933894,
-      131885
+      795054781,
+      120887
     ],
     [
       "BLACKPINK IN YOUR AREA (Japanese Version)",
-      497899854,
-      56753
+      497954249,
+      54395
     ],
     [
       "BLACKPINK (Japanese Version)",
-      296637080,
-      33647
+      296669555,
+      32475
     ],
     [
       "BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-      187032144,
-      37228
+      187068360,
+      36216
     ],
     [
       "BLACKPINK 2018 TOUR 'IN YOUR AREA' SEOUL (Live)",
-      122368830,
-      14176
+      122382300,
+      13470
     ],
     [
       "KILL THIS LOVE (JP Ver.)",
-      66572983,
-      5224
+      66577929,
+      4946
     ],
     [
       "BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME- (Live)",
-      57740561,
-      5206
+      57745623,
+      5062
     ]
   ],
-  "chartsDate": "2026-12-19",
+  "chartsDate": "2026-12-21",
   "charts": [],
   "sourceLinks": {
     "kworbSongs": "https://kworb.net/spotify/artist/41MozSoPIsD1dJM0CLPjZF_songs.html",
