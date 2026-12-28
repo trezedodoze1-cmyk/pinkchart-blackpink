@@ -4,648 +4,648 @@
     "artistId": "41MozSoPIsD1dJM0CLPjZF",
     "metrics": {
       "streams": {
-        "value": 18205867286,
-        "date": "2026-12-26",
+        "value": 18209623276,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "dailyStreams": {
-        "value": 3335249,
-        "date": "2026-12-26",
+        "value": 3755990,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "monthlyListeners": {
-        "value": 17972501,
-        "date": "2026-12-26",
+        "value": 17997067,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       },
       "followers": {
-        "value": 62011829,
-        "date": "2026-12-26",
+        "value": 62028122,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       },
       "tracks": {
         "value": 109,
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       }
     },
-    "songsDate": "2026-12-26",
+    "songsDate": "2026-12-27",
     "songs": [
       [
         "How You Like That",
-        1314570546,
-        197623
+        1314790598,
+        220052
       ],
       [
         "Kill This Love",
-        1094069371,
-        134984
+        1094223946,
+        154575
       ],
       [
         "Pink Venom",
-        1057526795,
-        172344
+        1057722713,
+        195918
       ],
       [
         "Shut Down",
-        931103073,
-        154198
+        931280165,
+        177092
       ],
       [
         "DDU-DU DDU-DU",
-        908917040,
-        150546
+        909085822,
+        168782
       ],
       [
         "As If It's Your Last",
-        841179814,
-        212205
+        841413832,
+        234018
       ],
       [
         "Kiss And Make Up",
-        795726838,
-        107360
+        795856865,
+        130027
       ],
       [
         "Lovesick Girls",
-        781463986,
-        153830
+        781625992,
+        162006
       ],
       [
         "BOOMBAYAH",
-        747161051,
-        157703
+        747342640,
+        181589
       ],
       [
         "JUMP",
-        743630230,
-        346788
+        744035618,
+        405388
       ],
       [
         "Ice Cream (with Selena Gomez)",
-        683408672,
-        65226
+        683485922,
+        77250
       ],
       [
         "Pretty Savage",
-        609565915,
-        97643
+        609676344,
+        110429
       ],
       [
         "PLAYING WITH FIRE",
-        584193610,
-        166003
+        584375925,
+        182315
       ],
       [
         "WHISTLE",
-        519918484,
-        106257
+        520035569,
+        117085
       ],
       [
         "Typa Girl",
-        495198883,
-        63741
+        495271389,
+        72506
       ],
       [
         "Forever Young",
-        462638873,
-        111468
+        462762772,
+        123899
       ],
       [
         "Sour Candy (with BLACKPINK)",
-        431937542,
-        35671
+        431979914,
+        42372
       ],
       [
         "Don't Know What To Do",
-        376305602,
-        71235
+        376385897,
+        80295
       ],
       [
         "Tally",
-        351071990,
-        42725
+        351120806,
+        48816
       ],
       [
         "Love To Hate Me",
-        300051547,
-        44379
+        300101713,
+        50166
       ],
       [
         "STAY",
-        295207238,
-        60856
+        295274582,
+        67344
       ],
       [
         "Crazy Over You",
-        287725826,
-        36859
+        287766081,
+        40255
       ],
       [
         "Hard to Love",
-        279074770,
-        33256
+        279111257,
+        36487
       ],
       [
         "Bet You Wanna (feat. Cardi B)",
-        226153179,
-        18956
+        226175032,
+        21853
       ],
       [
         "You Never Know",
-        211043956,
-        26682
+        211075420,
+        31464
       ],
       [
         "Really",
-        202977507,
-        32701
+        203014860,
+        37353
       ],
       [
         "Kick It",
-        196524317,
-        28916
+        196555996,
+        31679
       ],
       [
         "See U Later",
-        178173160,
-        31504
+        178208710,
+        35550
       ],
       [
         "THE GIRLS - BLACKPINK THE GAME OST",
-        171626908,
-        26003
+        171656679,
+        29771
       ],
       [
         "The Happiest Girl",
-        170013225,
-        25191
+        170041436,
+        28211
       ],
       [
         "Ready For Love",
-        155710640,
-        24437
+        155737759,
+        27119
       ],
       [
         "Yeah Yeah Yeah",
-        151397620,
-        18716
+        151417842,
+        20222
       ],
       [
         "Hope Not",
-        144733678,
-        18493
+        144754657,
+        20979
       ],
       [
         "GO",
-        117858255,
-        98157
+        117972653,
+        114398
       ],
       [
         "BOOMBAYAH - Japanese Version",
-        101163922,
-        8013
+        101172944,
+        9022
       ],
       [
         "DDU-DU DDU-DU - Remix",
-        96354317,
-        9834
+        96364965,
+        10648
       ],
       [
         "DDU-DU DDU-DU - Japanese Version",
-        82563728,
-        7610
+        82572183,
+        8455
       ],
       [
         "WHISTLE - Acoustic Ver.",
-        82312035,
-        10490
+        82323337,
+        11302
       ],
       [
         "SO HOT - THEBLACKLABEL REMIX BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        80970303,
-        8955
+        80980603,
+        10300
       ],
       [
         "Champion",
-        58725213,
-        50271
+        58781316,
+        56103
       ],
       [
         "AS IF ITâS YOUR LAST - Japanese Version",
-        57918190,
-        13210
+        57931284,
+        13094
       ],
       [
         "FOREVER YOUNG - Japanese Version",
-        47343380,
-        4494
+        47348239,
+        4859
       ],
       [
         "WHISTLE - Japanese Version",
-        46699244,
-        3071
+        46702801,
+        3557
       ],
       [
         "PLAYING WITH FIRE - Japanese Version",
-        44645941,
-        3625
+        44649587,
+        3646
       ],
       [
         "DDU-DU DDU-DU - Live",
-        43436817,
-        3979
+        43441246,
+        4429
       ],
       [
         "Me and my",
-        41642123,
-        36396
+        41683495,
+        41372
       ],
       [
         "SEE U LATER - Japanese Version",
-        40433520,
-        3714
+        40437555,
+        4035
       ],
       [
         "REALLY - Japanese Version",
-        38988073,
-        3834
+        38992325,
+        4252
       ],
       [
         "STAY - Japanese Version",
-        38478256,
-        2504
+        38480872,
+        2616
       ],
       [
         "KILL THIS LOVE - JP Ver.",
-        38072336,
-        1814
+        38074487,
+        2151
       ],
       [
         "Kiss and Make Up - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        34421841,
-        11564
+        34435101,
+        13260
       ],
       [
         "Fxxxboy",
-        29385600,
-        23028
+        29410844,
+        25244
       ],
       [
         "LET IT BEã YOU&Iã ONLY LOOK AT ME / ROSÃ - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME",
-        25345137,
-        2971
+        25348246,
+        3109
       ],
       [
         "Pretty Savage - JP Ver.",
-        20536751,
-        876
+        20537891,
+        1140
       ],
       [
         "éªã®è¯ / JISOO - LIVE BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        15369662,
-        4614
+        15371982,
+        2320
       ],
       [
         "DDU-DU DDU-DU - Remix -JP Ver.-",
-        14298605,
-        844
+        14299548,
+        943
       ],
       [
         "Pretty Savage - Live",
-        13051204,
-        2032
+        13053415,
+        2211
       ],
       [
         "YOU & I + ONLY LOOK AT ME - Live",
-        11621849,
-        2014
+        11623963,
+        2114
       ],
       [
         "How You Like That - JP Ver.",
-        11568346,
-        4059
+        11572825,
+        4479
       ],
       [
         "Crazy Over You - Live",
-        11315657,
-        1269
+        11317140,
+        1483
       ],
       [
         "DDU-DU DDU-DU - Live",
-        11132483,
-        1547
+        11134180,
+        1697
       ],
       [
         "Sour Candy (with BLACKPINK) - Shygirl & Mura Masa Remix",
-        9680358,
-        583
+        9681083,
+        725
       ],
       [
         "Love To Hate Me + You Never Know - Live",
-        9223059,
-        1200
+        9224431,
+        1372
       ],
       [
         "PLAYING WITH FIRE - Live",
-        8981146,
-        1458
+        8982761,
+        1615
       ],
       [
         "Don't Know What To Do - Live",
-        8908863,
-        971
+        8910124,
+        1261
       ],
       [
         "DDU-DU DDU-DU - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        8722972,
-        393
+        8723445,
+        473
       ],
       [
         "WHISTLE - Acoustic Ver.ãJapanese Version",
-        7931141,
-        357
+        7931516,
+        375
       ],
       [
         "Forever Young - Live",
-        7823199,
-        741
+        7824092,
+        893
       ],
       [
         "BOOMBAYAH - Live",
-        7122200,
-        877
+        7123171,
+        971
       ],
       [
         "WHISTLE - Live",
-        6996763,
-        784
+        6997678,
+        915
       ],
       [
         "SOLO - Live",
-        6987868,
-        506
+        6988478,
+        610
       ],
       [
         "As If It's Your Last - Live",
-        6705214,
-        901
+        6706216,
+        1002
       ],
       [
         "Kill This Love - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        6674522,
-        577
+        6675245,
+        723
       ],
       [
         "BOOMBAYAH - Live",
-        6565593,
-        686
+        6566367,
+        774
       ],
       [
         "ã©ã¹ãã»ã¯ãªã¹ãã¹ ã èµ¤é¼»ã®ããã«ã¤ - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        6033235,
-        13182
+        6038797,
+        5562
       ],
       [
         "Forever Young - Live",
-        5912571,
-        794
+        5913453,
+        882
       ],
       [
         "DON'T KNOW WHAT TO DO - JP Ver.",
-        5719201,
-        693
+        5720014,
+        813
       ],
       [
         "DDU DDU-DU (Remix Version) - Live",
-        5701659,
-        355
+        5702031,
+        372
       ],
       [
         "FOREVER YOUNG - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        5615049,
-        489
+        5615590,
+        541
       ],
       [
         "PLAYING WITH FIRE - Live",
-        5519767,
-        641
+        5520437,
+        670
       ],
       [
         "STAY (Remix Version) - Live",
-        5399122,
-        338
+        5399474,
+        352
       ],
       [
         "WHISTLE (Remix Version) - Live",
-        5385740,
-        531
+        5386334,
+        594
       ],
       [
         "Really (Reggae Version) - Live",
-        5343202,
-        420
+        5343679,
+        477
       ],
       [
         "As If It's Your Last - Live",
-        5290632,
-        439
+        5291105,
+        473
       ],
       [
         "BOOMBAYAH - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        5096129,
-        645
+        5096825,
+        696
       ],
       [
         "STAY - Live",
-        4686023,
-        684
+        4686598,
+        575
       ],
       [
         "WHISTLE - Live",
-        4638010,
-        280
+        4638341,
+        331
       ],
       [
         "Donât Know What To Do - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        4600549,
-        279
-      ],
-      [
-        "WHISTLE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        4591241,
-        327
-      ],
-      [
-        "STAY - Remix / JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        4415044,
-        259
-      ],
-      [
-        "You Never Know - JP Ver.",
-        4290219,
-        410
-      ],
-      [
-        "KICK IT - JP Ver.",
-        4271702,
-        667
-      ],
-      [
-        "HOPE NOT - JP Ver.",
-        4241745,
-        500
-      ],
-      [
-        "DDU-DU DDU-DU - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        4113037,
-        276
-      ],
-      [
-        "See U Later - Live",
-        4052453,
+        4600837,
         288
       ],
       [
+        "WHISTLE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+        4591602,
+        361
+      ],
+      [
+        "STAY - Remix / JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+        4415345,
+        301
+      ],
+      [
+        "You Never Know - JP Ver.",
+        4290692,
+        473
+      ],
+      [
+        "KICK IT - JP Ver.",
+        4272409,
+        707
+      ],
+      [
+        "HOPE NOT - JP Ver.",
+        4242253,
+        508
+      ],
+      [
+        "DDU-DU DDU-DU - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+        4113335,
+        298
+      ],
+      [
+        "See U Later - Live",
+        4052815,
+        362
+      ],
+      [
         "AS IF ITâS YOUR LAST - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        4034874,
-        425
+        4035344,
+        470
       ],
       [
         "Kiss and Make Up (Remix) [Mixed]",
-        3886975,
-        119
+        3887105,
+        130
       ],
       [
         "REALLY - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        3691606,
-        249
-      ],
-      [
-        "PLAYING WITH FIRE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        3681410,
-        312
-      ],
-      [
-        "Kick It - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        3552563,
-        237
-      ],
-      [
-        "SEE U LATER - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-        3095659,
-        211
-      ],
-      [
-        "BOOMBAYAH - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        3038924,
-        300
-      ],
-      [
-        "FOREVER YOUNG - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        3020457,
-        240
-      ],
-      [
-        "WHISTLE - Acoustic Ver. BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        2835933,
+        3691852,
         246
       ],
       [
+        "PLAYING WITH FIRE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+        3681760,
+        350
+      ],
+      [
+        "Kick It - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+        3552825,
+        262
+      ],
+      [
+        "SEE U LATER - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+        3095871,
+        212
+      ],
+      [
+        "BOOMBAYAH - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+        3039202,
+        278
+      ],
+      [
+        "FOREVER YOUNG - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+        3020718,
+        261
+      ],
+      [
+        "WHISTLE - Acoustic Ver. BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+        2836171,
+        238
+      ],
+      [
         "STAY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        2774637,
-        216
+        2774865,
+        228
       ],
       [
         "AS IF ITâS YOUR LAST - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        2588784,
-        243
+        2589055,
+        271
       ],
       [
         "PLAYING WITH FIRE - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        2423680,
-        217
+        2423874,
+        194
       ],
       [
         "REALLY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        2236795,
-        222
+        2237019,
+        224
       ],
       [
         "SEE U LATER - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        2111087,
-        193
+        2111262,
+        175
       ]
     ],
-    "albumsDate": "2026-12-26",
+    "albumsDate": "2026-12-27",
     "albums": [
       [
         "THE ALBUM",
-        4413983627,
-        641198
+        4414697102,
+        713475
       ],
       [
         "BORN PINK",
-        3591096996,
-        534608
+        3591703367,
+        606371
       ],
       [
         "BLACKPINK 2021 'THE SHOW' LIVE",
-        3279453063,
-        498270
+        3280003105,
+        550042
       ],
       [
         "THE ALBUM (JP Ver.)",
-        2315198526,
-        324595
+        2315556148,
+        357622
       ],
       [
         "DEADLINE",
-        991241421,
-        554640
+        991883926,
+        642505
       ],
       [
         "Dua Lipa (Complete Edition)",
-        795726838,
-        107360
+        795856865,
+        130027
       ],
       [
         "BLACKPINK IN YOUR AREA (Japanese Version)",
-        498234254,
-        50075
+        498287790,
+        53536
       ],
       [
         "BLACKPINK (Japanese Version)",
-        296836694,
-        30780
+        296869004,
+        32310
       ],
       [
         "BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        187283512,
-        43439
+        187320230,
+        36718
       ],
       [
         "BLACKPINK 2018 TOUR 'IN YOUR AREA' SEOUL (Live)",
-        122451934,
-        11902
+        122464960,
+        13026
       ],
       [
         "KILL THIS LOVE (JP Ver.)",
-        66603589,
-        4518
+        66608711,
+        5122
       ],
       [
         "BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME- (Live)",
-        57771618,
-        4403
+        57776541,
+        4923
       ]
     ],
-    "chartsDate": "2026-12-25",
+    "chartsDate": "2026-12-27",
     "charts": [],
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/41MozSoPIsD1dJM0CLPjZF_songs.html",
@@ -661,207 +661,207 @@
     "artistId": "250b0Wlc5Vk0CoUsaCY84M",
     "metrics": {
       "streams": {
-        "value": 9275840460,
-        "date": "2026-12-26",
+        "value": 9281839330,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "dailyStreams": {
-        "value": 5018647,
-        "date": "2026-12-26",
+        "value": 5675688,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "tracks": {
         "value": 45,
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "monthlyListeners": {
-        "value": 48684555,
-        "date": "2026-12-26",
+        "value": 48548292,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       },
       "followers": {
-        "value": 17584514,
-        "date": "2026-12-26",
+        "value": 17597723,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       }
     },
-    "songsDate": "2026-12-26",
+    "songsDate": "2026-12-27",
     "songs": [
       [
         "One Of The Girls (with JENNIE, Lily Rose Depp)",
-        3040804745,
-        1439574
+        3042439582,
+        1634837
       ],
       [
         "like JENNIE",
-        1005429452,
-        473923
+        1005962756,
+        533304
       ],
       [
         "SOLO",
-        813059488,
-        117922
+        813185877,
+        126389
       ],
       [
         "Dracula (with JENNIE)",
-        659033878,
-        962713
+        660163614,
+        1129736
       ],
       [
         "Mantra",
-        607889890,
-        202168
+        608119453,
+        229563
       ],
       [
         "ExtraL (feat. Doechii)",
-        370473142,
-        127698
+        370619482,
+        146340
       ],
       [
         "You & Me",
-        365055309,
-        76387
+        365134994,
+        79685
       ],
       [
         "SPOT!",
-        319575003,
-        81692
+        319665834,
+        90831
       ],
       [
         "Love Hangover (feat. Dominic Fike)",
-        259965397,
-        73773
+        260049138,
+        83741
       ],
       [
         "Handlebars (feat. Dua Lipa)",
-        241390966,
-        109469
+        241517316,
+        126350
       ],
       [
         "Seoul City",
-        233880568,
-        170010
+        234067389,
+        186821
       ],
       [
         "ZEN",
-        123675562,
-        77469
+        123764043,
+        88481
       ],
       [
         "You & Me (Coachella ver.)",
-        120409492,
-        28753
+        120441278,
+        31786
       ],
       [
         "with the IE (way up)",
-        119500279,
-        66825
+        119573120,
+        72841
       ],
       [
         "Damn Right (feat. Childish Gambino & Kali Uchis)",
-        110480517,
-        47664
+        110534502,
+        53985
       ],
       [
         "Less than a Lover",
-        98562139,
-        194381
+        98777558,
+        215419
       ],
       [
         "start a war",
-        89604643,
-        48447
+        89659628,
+        54985
       ],
       [
         "Black (Feat. JENNIE of BLACKPINK)",
-        78695631,
-        52506
+        79076814,
+        54454
       ],
       [
         "Filter",
-        54858615,
-        28723
+        54891472,
+        32857
       ],
       [
         "Starlight",
-        53396613,
-        30896
+        53428781,
+        32168
       ],
       [
         "twin",
-        51501514,
-        24568
+        51528111,
+        26597
       ],
       [
         "One Of The Girls - Sped Up",
-        51281399,
-        13158
+        51295971,
+        14572
       ],
       [
         "FALLEN ANGEL",
-        48437816,
-        136859
+        48586883,
+        149067
       ],
       [
         "SOLO - Live",
-        44470991,
-        13259
+        44482050,
+        11059
       ],
       [
         "Intro : JANE with FKJ",
-        39181579,
-        15866
+        39199208,
+        17629
       ],
       [
         "F.T.S.",
-        38209910,
-        20361
+        38233657,
+        23747
       ],
       [
         "Slow Motion",
-        35524437,
-        7177
+        35532581,
+        8144
       ],
       [
         "like JENNIE - Extended Remix",
-        32767630,
-        58378
+        32835970,
+        68340
       ],
       [
         "HEAVEN",
-        32695135,
-        83943
+        32787426,
+        92291
       ],
       [
         "One Of The Girls - Slowed",
-        15432761,
-        5967
+        15439360,
+        6599
       ],
       [
         "SOLO - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-        14888730,
-        4171
+        14892168,
+        3438
       ],
       [
         "like JENNIE - Peggy Gou Remix",
-        14643988,
-        5747
+        14650748,
+        6760
       ],
       [
         "like JENNIE - EDM Remix",
-        13360731,
-        15316
+        13378347,
+        17616
       ],
       [
         "Power Trip (from GTAVI: The Album)",
-        13028558,
-        123288
+        13165035,
+        136477
       ],
       [
         "Special",
@@ -870,85 +870,85 @@
       ],
       [
         "One Of The Girls - Instrumental",
-        8440568,
-        4440
+        8445336,
+        4768
       ],
       [
         "ExtraL - Just JENNIE",
-        7671486,
-        9266
+        7682747,
+        11261
       ],
       [
         "Damn Right - Just JENNIE",
-        7459120,
-        8355
+        7468391,
+        9271
       ],
       [
         "Someone to Hold (from the Netflix Film \"Steps\")",
-        6693490,
-        34036
+        6731164,
+        37674
       ],
       [
         "One Of The Girls - A Cappella",
-        5852614,
-        3072
+        5855926,
+        3312
       ],
       [
         "Handlebars - Just JENNIE",
-        5803259,
-        6625
+        5809999,
+        6740
       ],
       [
         "Dracula (with JENNIE) - Boys Noize Disko Version",
-        4453144,
-        5333
+        4459651,
+        6507
       ],
       [
         "Love Hangover - Just JENNIE",
-        3967051,
-        4013
+        3971650,
+        4599
       ],
       [
         "like JENNIE - Peggy Gou Remix - EXTENDED MIX",
-        840680,
-        224
+        841019,
+        339
       ],
       [
         "Dracula (with JENNIE) - Instrumental",
-        651676,
-        685
+        652437,
+        761
       ]
     ],
-    "albumsDate": "2026-12-26",
+    "albumsDate": "2026-12-27",
     "albums": [
       [
         "Ruby (The Complete Collection)",
-        3470467924,
-        1619813
+        3472295160,
+        1827236
       ],
       [
         "Ruby",
-        3399438647,
-        1517860
+        3401148056,
+        1709409
       ],
       [
         "Ruby",
-        3361228737,
-        1497499
+        3362914399,
+        1685662
       ],
       [
         "Fallen Angel",
-        179695090,
-        415183
+        180151867,
+        456777
       ],
       [
         "Grand Theft Auto VI: The Album",
-        13028558,
-        123288
+        13165035,
+        136477
       ]
     ],
     "charts": [],
-    "chartsDate": "2026-12-25",
+    "chartsDate": "2026-12-27",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/250b0Wlc5Vk0CoUsaCY84M_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/250b0Wlc5Vk0CoUsaCY84M_albums.html",
@@ -963,72 +963,72 @@
     "artistId": "5L1lO4eRHmJ7a0Q6csE5cT",
     "metrics": {
       "streams": {
-        "value": 5972107454,
-        "date": "2026-12-26",
+        "value": 5975340939,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "dailyStreams": {
-        "value": 3335016,
-        "date": "2026-12-26",
+        "value": 3287172,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "tracks": {
         "value": 39,
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "monthlyListeners": {
-        "value": 18847433,
-        "date": "2026-12-26",
+        "value": 18890855,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       },
       "followers": {
-        "value": 17415647,
-        "date": "2026-12-26",
+        "value": 17426792,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       }
     },
-    "songsDate": "2026-12-26",
+    "songsDate": "2026-12-27",
     "songs": [
       [
         "MONEY",
-        1458801135,
-        175337
+        1459002527,
+        201392
       ],
       [
         "Rockstar",
-        665368457,
-        232206
+        665626134,
+        257677
       ],
       [
         "LALISA",
-        665351843,
-        107476
+        665469318,
+        117475
       ],
       [
         "Moonlit Floor (Kiss Me)",
-        456502530,
-        83241
+        456597329,
+        94799
       ],
       [
         "New Woman (feat. ROSALÃA)",
-        435527330,
-        85530
+        435627305,
+        99975
       ],
       [
         "Born Again (feat. Doja Cat & RAYE)",
-        413976775,
-        145184
+        414152879,
+        176104
       ],
       [
         "SG (with Ozuna, Megan Thee Stallion & LISA of BLACKPINK)",
-        358623030,
-        36499
+        358665222,
+        42192
       ],
       [
         "Shoong! (feat. LISA of BLACKPINK)",
@@ -1037,185 +1037,185 @@
       ],
       [
         "SaWaDiKa",
-        156069937,
-        627768
+        156787158,
+        717221
       ],
       [
         "Dream",
-        118658948,
-        128905
+        118802477,
+        143529
       ],
       [
         "FXCK UP THE WORLD (feat. Future)",
-        118618593,
-        29432
+        118652439,
+        33846
       ],
       [
         "Priceless (feat. LISA)",
-        112223448,
-        28422
+        112256483,
+        33035
       ],
       [
         "Chill",
-        83464928,
-        34740
+        83501849,
+        36921
       ],
       [
         "Bad Angel (with LISA)",
-        76306317,
-        89759
+        76407752,
+        101435
       ],
       [
         "When I'm With You (feat. Tyla)",
-        65035416,
-        24859
+        65062689,
+        27273
       ],
       [
         "Rockstar - Extended",
-        60626343,
-        12427
+        60640833,
+        14490
       ],
       [
         "FXCK UP THE WORLD (Vixi Solo Version)",
-        59608295,
-        37624
+        59651282,
+        42987
       ],
       [
         "Lifestyle",
-        58215664,
-        36638
+        58256438,
+        40774
       ],
       [
         "Goals",
-        51766781,
-        49548
+        51821132,
+        54351
       ],
       [
         "Elastigirl",
-        46249864,
-        24477
+        46277771,
+        27907
       ],
       [
         "Thunder",
-        45447950,
-        22773
+        45473609,
+        25659
       ],
       [
         "Tarantino",
-        43128685,
-        225657
+        43378400,
+        249715
       ],
       [
         "Rapunzel (feat. Megan Thee Stallion)",
-        27298923,
-        11328
+        27311376,
+        12453
       ],
       [
         "BADGRRRL",
-        23910654,
-        12074
+        23924245,
+        13591
       ],
       [
         "Rapunzel (Kiki Solo Version)",
-        18270057,
-        9303
+        18279998,
+        9941
       ],
       [
         "Moonlit Floor (Kiss Me) - Santa Baby Remix",
-        13705470,
-        109686
+        13754612,
+        49142
       ],
       [
         "Rockstar - Sped Up",
-        12533598,
-        1723
+        12535200,
+        1602
       ],
       [
         "Cut U Off",
-        11792226,
-        52829
+        11850453,
+        58227
       ],
       [
         "Rockstar - Instrumental",
-        11641586,
-        1200
+        11642872,
+        1286
       ],
       [
         "Sweat",
-        11479997,
-        50974
+        11534667,
+        54670
       ],
       [
         "Rockstar - Slowed Down",
-        10394891,
-        1434
+        10396311,
+        1420
       ],
       [
         "V12",
-        10263314,
-        48391
+        10316075,
+        52761
       ],
       [
         "Cobra",
-        9608448,
-        43201
+        9655614,
+        47166
       ],
       [
         "Leave With Me",
-        8599032,
-        97489
+        8698660,
+        99628
       ],
       [
         "Moonlit Floor (Kiss Me) - Live Performance Version",
-        7079617,
-        1324
-      ],
-      [
-        "Born Again (feat. Doja Cat & RAYE) - Purple Disco Machine Remix",
-        6585231,
-        3545
+        7080950,
+        1333
       ],
       [
         "Christmas Came Early",
-        6532145,
-        597404
+        6818269,
+        286124
+      ],
+      [
+        "Born Again (feat. Doja Cat & RAYE) - Purple Disco Machine Remix",
+        6589615,
+        4384
       ],
       [
         "Moonlit Floor (Kiss Me) - Instrumental",
-        2163505,
-        424
+        2163974,
+        469
       ],
       [
         "Born Again (feat. Doja Cat & RAYE) - Purple Disco Machine Extended Mix",
-        506367,
-        498
+        506898,
+        531
       ]
     ],
-    "albumsDate": "2026-12-26",
+    "albumsDate": "2026-12-27",
     "albums": [
       [
         "Alter Ego",
-        2636154384,
-        918314
+        2637197820,
+        1043436
       ],
       [
         "Alter Ego",
-        2076260093,
-        732370
+        2077081126,
+        821033
       ],
       [
         "PRESS PLAY",
-        242342607,
-        1048820
+        243522367,
+        1179760
       ],
       [
         "Love Is Like",
-        112223448,
-        28422
+        112256483,
+        33035
       ]
     ],
     "charts": [],
-    "chartsDate": "2026-12-25",
+    "chartsDate": "2026-12-27",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/5L1lO4eRHmJ7a0Q6csE5cT_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/5L1lO4eRHmJ7a0Q6csE5cT_albums.html",
@@ -1230,154 +1230,154 @@
     "artistId": "3eVa5w3URK5duf6eyVDbu9",
     "metrics": {
       "streams": {
-        "value": 6112450776,
-        "date": "2026-12-26",
+        "value": 6115313386,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "dailyStreams": {
-        "value": 2354806,
-        "date": "2026-12-26",
+        "value": 2582551,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "tracks": {
         "value": 19,
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "monthlyListeners": {
-        "value": 22757438,
-        "date": "2026-12-26",
+        "value": 22748229,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       },
       "followers": {
-        "value": 16790456,
-        "date": "2026-12-26",
+        "value": 16798022,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       }
     },
-    "songsDate": "2026-12-26",
+    "songsDate": "2026-12-27",
     "songs": [
       [
         "APT.",
-        2755132684,
-        965524
+        2756200227,
+        1067543
       ],
       [
         "On The Ground",
-        604516968,
-        73605
+        604596787,
+        79819
       ],
       [
         "toxic till the end",
-        512083347,
-        287011
+        512395483,
+        312136
       ],
       [
         "Gone",
-        486044394,
-        86325
+        486135885,
+        91491
       ],
       [
         "number one girl",
-        390154357,
-        214125
+        390389539,
+        235182
       ],
       [
         "Messy (From F1Â® The Movie)",
-        215150600,
-        95673
+        215258860,
+        108260
       ],
       [
         "On My Mind",
-        159627485,
-        62632
+        159701725,
+        74240
       ],
       [
         "drinks or coffee",
-        152219235,
-        53867
+        152278374,
+        59139
       ],
       [
         "stay a little longer",
-        124595621,
-        84071
+        124687118,
+        91497
       ],
       [
         "Without You (Feat. ROSE)",
-        109069206,
-        49869
+        109395941,
+        46676
       ],
       [
         "3am",
-        107813913,
-        58165
+        107881051,
+        67138
       ],
       [
         "two years",
-        104596035,
-        77980
+        104681338,
+        85303
       ],
       [
         "gameboy",
-        99374396,
-        37343
+        99413398,
+        39002
       ],
       [
         "too bad for us",
-        64027175,
-        35049
+        64064234,
+        37059
       ],
       [
         "dance all night",
-        63416438,
-        27495
+        63446493,
+        30055
       ],
       [
         "call it the end",
-        52347656,
-        27652
+        52375114,
+        27458
       ],
       [
         "not the same",
-        50503411,
-        23976
+        50529137,
+        25726
       ],
       [
         "Gone - Live",
-        31397276,
-        3714
+        31401487,
+        4211
       ],
       [
         "new trick",
-        30380579,
-        90730
+        30481195,
+        100616
       ]
     ],
-    "albumsDate": "2026-12-26",
+    "albumsDate": "2026-12-27",
     "albums": [
       [
         "rosie",
-        4476264268,
-        1892258
+        4478341506,
+        2077238
       ],
       [
         "^ Canciones para bailar en la cocina",
-        2755132684,
-        965524
+        2756200227,
+        1067543
       ],
       [
         "You'll Be Alright, Kid",
-        159627485,
-        62632
+        159701725,
+        74240
       ]
     ],
     "charts": [],
-    "chartsDate": "2026-12-25",
+    "chartsDate": "2026-12-27",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/3eVa5w3URK5duf6eyVDbu9_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/3eVa5w3URK5duf6eyVDbu9_albums.html",
@@ -1391,120 +1391,120 @@
     "artistId": "6UZ0ba50XreR4TM8u322gs",
     "metrics": {
       "streams": {
-        "value": 1514920559,
-        "date": "2026-12-20",
+        "value": 1520725396,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "dailyStreams": {
-        "value": 933087,
-        "date": "2026-12-20",
+        "value": 829256,
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "tracks": {
         "value": 15,
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "source": "Kworb",
         "approximate": false
       },
       "monthlyListeners": {
-        "value": 5758406,
-        "date": "2026-12-26",
+        "value": 5744108,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       },
       "followers": {
-        "value": 10431521,
-        "date": "2026-12-26",
+        "value": 10438734,
+        "date": "2026-12-27",
         "source": "Metrika (Spotify)",
         "approximate": false
       }
     },
-    "songsDate": "2026-12-20",
+    "songsDate": "2026-12-27",
     "songs": [
       [
         "FLOWER",
-        648033898,
-        104635
+        648755909,
+        103144
       ],
       [
         "earthquake",
-        213118121,
-        135843
-      ],
-      [
-        "All Eyes On Me",
-        195027981,
-        35831
+        213934516,
+        116627
       ],
       [
         "EYES CLOSED (with ZAYN)",
-        194868716,
-        117797
+        195623459,
+        107820
+      ],
+      [
+        "All Eyes On Me",
+        195257111,
+        32732
       ],
       [
         "Your Love",
-        94769365,
-        72261
+        95215505,
+        63734
       ],
       [
         "Hugs & Kisses",
-        52870492,
-        34465
+        53088758,
+        31180
       ],
       [
         "TEARS",
-        38505033,
-        28397
+        38702630,
+        28228
       ],
       [
         "CLICK",
-        35971866,
-        112226
+        36659975,
+        98301
       ],
       [
         "ADDICTED",
-        24636552,
-        234661
+        26057861,
+        203044
       ],
       [
         "earthquake - Sam Feldt remix",
-        5680917,
-        2526
+        5699621,
+        2672
       ],
       [
         "EYES CLOSED (with ZAYN) - 2X",
-        3898665,
-        3873
+        3927473,
+        4115
       ],
       [
         "Sun Showers (From \"The Angry Birds Movie 3â)",
-        3428920,
-        45591
+        3658133,
+        32744
       ],
       [
         "EYES CLOSED (with ZAYN) - 0.5X",
-        1704571,
-        1708
+        1715444,
+        1553
       ],
       [
         "EYES CLOSED (with ZAYN) - BARE",
-        1584039,
-        1904
+        1596854,
+        1830
       ],
       [
         "EYES CLOSED (with ZAYN) - UNVEILED",
-        821423,
-        1369
+        832147,
+        1532
       ]
     ],
-    "albumsDate": "2026-12-20",
+    "albumsDate": "2026-12-27",
     "albums": [
       [
         "AMORTAGE",
-        399263011,
-        270967
+        400941409,
+        239771
       ]
     ],
     "charts": [
@@ -1520,7 +1520,7 @@
         "source": "Spotify Top"
       }
     ],
-    "chartsDate": "2026-12-25",
+    "chartsDate": "2026-12-27",
     "sourceLinks": {
       "kworbSongs": "https://kworb.net/spotify/artist/6UZ0ba50XreR4TM8u322gs_songs.html",
       "kworbAlbums": "https://kworb.net/spotify/artist/6UZ0ba50XreR4TM8u322gs_albums.html",
